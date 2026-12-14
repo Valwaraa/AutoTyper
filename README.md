@@ -15,13 +15,3 @@ A lightweight Windows desktop auto-typing utility written in Go, featuring custo
 1. Download the latest `AutoTyper.exe` from the [Releases](https://github.com/Valwaraa/AutoTyper/releases) page.
 2. Run `AutoTyper.exe` (accept the administrator prompt if required for typing into elevated windows).
 3. Configure your text, hotkey, and options, then press your hotkey (default `Shift + Home`) to start or stop typing.
-
-## Building from Source (Windows)
-
-Requirements: Go (Windows `amd64` / `arm64`)
-
-```bash
-gofmt -w .
-go vet ./...
-go test ./...
-build.bat
